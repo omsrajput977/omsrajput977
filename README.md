@@ -1,7 +1,7 @@
 <div align="center">
 
-  <!-- Animated Hero Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0ea5e9,100:14b8a6&height=165&section=header&text=Om%20Sanjaykumar%20Rajput&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Engineer%20%E2%80%A2%20AI%2FML%20%26%20Systems%20Builder%20%E2%80%A2%203x%20Hackathon%20Winner&descSize=16&descAlignY=64" width="100%" alt="Om Sanjaykumar Rajput Banner" />
+  <!-- Hero Banner -->
+  <img src="./assets/header-banner.svg" width="100%" alt="Om Rajput Banner" />
 
   <!-- Typing Tagline -->
   <a href="https://github.com/omsrajput977">
@@ -205,5 +205,5 @@ I'm a 2nd-year Computer Science undergraduate based in **Bengaluru, India**, pur
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0ea5e9,100:14b8a6&height=100&section=footer" width="100%" alt="Footer Wave"/>
+  <img src="./assets/footer-wave.svg" width="100%" alt="Footer Wave"/>
 </p>
